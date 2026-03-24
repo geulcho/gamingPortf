@@ -1,0 +1,42 @@
+{
+  "sites": [
+    {
+      "name": "Cyberpunk 2077",
+      "url": "https://www.cyberpunk.net/pt/en/",
+      "title": "Home of the Cyberpunk 2077 universe — games, anime & more",
+      "design_style": "Cyberpunk / Futuristic / High-tech Low-life",
+      "ui_characteristics": [
+        "Neon colors (Yellow, Cyan, Magenta)",
+        "Glitch effects",
+        "Geometric shapes",
+        "High contrast",
+        "Immersive media-heavy layout"
+      ]
+    },
+    {
+      "name": "NES.css",
+      "url": "https://nostalgic-css.github.io/NES.css/",
+      "title": "NES.css - NES-style CSS Framework",
+      "framework_info": {
+        "type": "CSS Framework",
+        "style": "8-bit / Retro / NES-style",
+        "installation": "npm, Yarn, or CDN",
+        "features": [
+          "Component-based (Buttons, Containers, Dialogs, etc.)",
+          "No JavaScript dependency",
+          "Pixel-art icons and characters"
+        ]
+      },
+      "ui_characteristics": [
+        "Pixelated borders and fonts",
+        "Limited color palette (Retro style)",
+        "Blocky, grid-based components",
+        "Nostalgic gaming aesthetic"
+      ]
+    }
+  ],
+  "metadata": {
+    "last_updated": "2026-03-24",
+    "description": "Integrated information of Cyberpunk.net and NES.css framework"
+  }
+}
